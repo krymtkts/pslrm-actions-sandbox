@@ -11,7 +11,7 @@ This repository covers [`krymtkts/pslrm-bump-action`](https://github.com/krymtkt
 This workflow will run against `projects/no-change-project`.
 
 - Purpose: confirm `pslrm-bump-action` reports `changed=false` when the lockfile is up to date.
-- Ref coverage: `@main`, `@v0.0.3`, and `@v0`.
+- Ref coverage: `@main`, `@v0.0.4`, and `@v0`.
 - Platform coverage: `core` and Windows PowerShell (`target-powershell-edition=desktop`).
 - File: `.github/workflows/pslrm-bump-no-change.yml`
 - Trigger: `workflow_dispatch`
@@ -23,7 +23,7 @@ This workflow will run against `projects/no-change-project`.
 This workflow will run against dedicated `projects/stale-lockfile-*` fixtures.
 
 - Purpose: confirm each ref / PowerShell case can handle its own bump branch / pull request path.
-- Ref coverage: `@main`, `@v0.0.3`, and `@v0`.
+- Ref coverage: `@main`, `@v0.0.4`, and `@v0`.
 - Platform coverage: `core` and Windows PowerShell (`target-powershell-edition=desktop`).
 - Fixture model: every case uses its own stale lockfile copy and its own module name.
 - Expected result: every case should return `result=created`, `updated`, or `noop`.

@@ -9,12 +9,12 @@ workflows:
         - 'actions/checkout@v6'
         - 'krymtkts/pslrm-bump-action@main'
         - 'krymtkts/pslrm-bump-action@v0'
-        - 'krymtkts/pslrm-bump-action@v0.0.3'
+        - 'krymtkts/pslrm-bump-action@v0.0.4'
     '.github/workflows/pslrm-bump-no-change.yml':
         - 'actions/checkout@v6'
         - 'krymtkts/pslrm-bump-action@main'
         - 'krymtkts/pslrm-bump-action@v0'
-        - 'krymtkts/pslrm-bump-action@v0.0.3'
+        - 'krymtkts/pslrm-bump-action@v0.0.4'
 dependencies:
     'actions/checkout@v6':
         ref: 'v6'
@@ -23,16 +23,16 @@ dependencies:
         repo_id: 197814629
     'krymtkts/pslrm-bump-action@main':
         ref: 'main'
-        commit: 'sha1-9b65d0a6f4420b5d8890a0a56fc565f50d341412'
+        commit: 'sha1-19b95aaeaa873e0f7864d6f747c1febce45c6fef'
         owner_id: 13184040
         repo_id: 1208598156
     'krymtkts/pslrm-bump-action@v0':
         ref: 'v0'
-        commit: 'sha1-f630c1e10eb7a43aa08ad2444bf3bcac4fa6d934'
+        commit: 'sha1-19b95aaeaa873e0f7864d6f747c1febce45c6fef'
         owner_id: 13184040
         repo_id: 1208598156
-    'krymtkts/pslrm-bump-action@v0.0.3':
-        ref: 'v0.0.3'
-        commit: 'sha1-f630c1e10eb7a43aa08ad2444bf3bcac4fa6d934'
+    'krymtkts/pslrm-bump-action@v0.0.4':
+        ref: 'v0.0.4'
+        commit: 'sha1-19b95aaeaa873e0f7864d6f747c1febce45c6fef'
         owner_id: 13184040
         repo_id: 1208598156
